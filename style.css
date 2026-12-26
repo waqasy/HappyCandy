@@ -139,74 +139,6 @@ nav a:hover, nav [aria-current] { text-decoration: underline; text-underline-off
 .hero-art .star:nth-of-type(3) { right: 2%; top: 44%; color: white; }
 .hero-art .star:nth-of-type(4) { bottom: 1%; left: 22%; color: var(--pink); font-size: 2rem; }
 
-.truck-launch { padding: clamp(25px, 5vw, 72px) clamp(18px, 5vw, 72px) 0; }
-
-.truck-launch-inner {
-  display: grid;
-  grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr);
-  align-items: center;
-  gap: clamp(12px, 3vw, 40px);
-  max-width: 1280px;
-  margin-inline: auto;
-  padding: clamp(22px, 4.6vw, 64px);
-  background: linear-gradient(130deg, #ffe6f3, #ffc1e1);
-  border: 2px solid var(--ink);
-  border-radius: 28px;
-  box-shadow: 5px 7px var(--ink);
-}
-
-.truck-launch-copy h2 {
-  max-width: 11ch;
-  font-size: clamp(2.5rem, 5.5vw, 5rem);
-  text-transform: uppercase;
-  text-wrap: balance;
-}
-
-.truck-launch-badge {
-  display: inline-block;
-  margin: 0 0 15px;
-  padding: 6px 12px;
-  border: 2px solid var(--ink);
-  border-radius: 999px;
-  background: var(--yellow);
-  font: 700 1.05rem/1.1 var(--nav);
-  letter-spacing: .04em;
-  text-transform: uppercase;
-}
-
-.truck-launch-stop { margin: 16px 0 8px; font-size: clamp(1.2rem, 2vw, 1.7rem); }
-.truck-launch-stop strong { color: var(--berry); }
-.truck-launch-stop + p { max-width: 34ch; margin: 0; }
-
-.truck-launch-art { position: relative; isolation: isolate; }
-.truck-launch-art::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: 10% 3% 8%;
-  border-radius: 49% 51% 47% 53% / 57% 53% 47% 43%;
-  background: #fff5a8;
-  transform: rotate(-8deg);
-}
-
-.truck-launch-art img {
-  width: 100%;
-  height: auto;
-  filter: drop-shadow(4px 9px 5px #4214323d);
-}
-
-.truck-sparkle {
-  position: absolute;
-  color: var(--berry);
-  font-size: clamp(1.35rem, 3.1vw, 2.6rem);
-  line-height: 1;
-  pointer-events: none;
-}
-
-.truck-sparkle:nth-child(1) { top: 13%; left: 8%; }
-.truck-sparkle:nth-child(2) { top: 5%; right: 10%; color: var(--white); }
-.truck-sparkle:nth-child(3) { bottom: 4%; right: 2%; font-size: clamp(1.1rem, 2vw, 1.8rem); }
-
 .catalogue { text-align: center; padding: 60px clamp(20px, 5vw, 72px) 78px; }
 .catalogue > h2, .catalogue > h1 { text-transform: uppercase; }
 .catalogue-more { background: #ffe0ef; border-top: 2px solid var(--ink); }
@@ -335,9 +267,6 @@ label { min-width: 0; font-weight: 700; }
   .hero h1 span { font-size: 1em; }
   .hero p { margin: 18px auto 20px; max-width: 33ch; }
   .hero-art { width: min(92%, 425px); margin: 24px auto 0; }
-  .truck-launch-inner { grid-template-columns: 1fr; text-align: center; }
-  .truck-launch-copy h2, .truck-launch-stop + p { margin-inline: auto; }
-  .truck-launch-art { width: min(100%, 460px); margin-inline: auto; }
   .catalogue { padding-top: 36px; }
   .pack-grid { grid-template-columns: minmax(0, 370px); justify-content: center; gap: 24px; margin-top: 24px; }
   .card-art { height: 265px; }
