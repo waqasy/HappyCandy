@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sour Mix | Happy Candy</title>
+  <meta name="description" content="Shop gummies, sour candy and assorted sweets for delivery across Pakistan.">
+  <link rel="icon" href="../assets/logo.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../product.css">
+  <script defer src="../settings.js"></script>
+  <script defer src="../site.js"></script>
+  <script defer src="../routes.js"></script>
+  <script defer src="../cart.js"></script>
+  <script defer src="../product.js"></script>
+</head>
+<body class="page-sour">
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="notice"><span class="star" aria-hidden="true">✦</span> Candy delivery across Pakistan <span class="star" aria-hidden="true">✦</span></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <button type="button" id="menu" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      <nav id="nav" aria-label="Main navigation"><a href="../shop/">Shop packs</a><a href="../story/">Our story</a><a href="../delivery/">Delivery</a></nav>
+      <a href="../" class="logo" aria-label="Happy Candy home"><img class="logo-image" width="1012" height="739" src="../assets/logo.png" alt="Happy Candy"></a>
+      <a class="cta header-order" href="../cart/"><span>Cart</span> <span class="cart-count" data-cart-count>0</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="product-showcase theme-sour">
+      <div class="product">
+        <div class="product-gallery">
+          <div class="product-art" data-view="front">
+            <span class="star" aria-hidden="true">✦</span><span class="star" aria-hidden="true">✦</span>
+            <img id="product-view" class="product-view" src="../assets/sour.webp" alt="Sour Mix clear-window candy pouch">
+          </div>
+          <div class="product-thumbs" role="group" aria-label="Product gallery" hidden>
+          <button type="button" class="product-thumb" aria-pressed="true" aria-controls="product-view" data-view="front" data-description="Sour Mix clear-window candy pouch">
+            <img src="../assets/sour.webp" alt="" width="70" height="70">
+            <span>Pack front</span>
+          </button>
+          <button type="button" class="product-thumb" aria-pressed="false" aria-controls="product-view" data-view="candy" data-description="A sample assortment of sugar-dusted sour rings and gummy worms">
+            <img src="../assets/sour-candy.webp" alt="" width="70" height="70">
+            <span>Candy close-up</span>
+          </button>
+          <button type="button" class="product-thumb" aria-pressed="false" aria-controls="product-view" data-view="label" data-description="The submarine illustration and its clear porthole of sour candy">
+            <img src="../assets/sour-label.webp" alt="" width="70" height="70">
+            <span>Candy window</span>
+          </button></div>
+        </div>
+        <div class="product-info">
+          <a href="../shop/" class="product-back">‹ Shop all packs</a>
+          <h1>Sour Mix</h1>
+          <p class="product-descriptor">Tangy gummies</p>
+          <p>Tangy rings and sugar-dusted gummies with a sour kick.</p>
+          <nav class="variants" aria-label="Candy mixes"><a class="theme-gummy" href="../gummy/">Gummy Mix</a><a class="theme-happy" href="../happy/">Happy Mix</a><a class="theme-sour" href="../sour/" aria-current="page">Sour Mix</a></nav>
+          <form action="../cart/" class="product-order" data-add-to-cart>
+            <input type="hidden" name="mix" value="sour">
+            <label class="product-quantity">Number of packs<input type="number" name="qty" min="1" max="999999999" required value="1"></label>
+            <button class="cta" type="submit">Add to cart <span aria-hidden="true">↗</span></button>
+          </form>
+          <div class="add-to-cart-feedback" hidden>
+            <p role="status"></p>
+            <a href="../cart/" hidden>View cart ↗</a>
+          </div>
+        </div>
+        <div class="pack-details">
+          <div class="detail-tabs" role="tablist" aria-label="Pack information" hidden><button type="button" id="detail-tab-inside" role="tab" aria-controls="detail-inside">What’s inside</button><button type="button" id="detail-tab-delivery" role="tab" aria-controls="detail-delivery">Delivery</button><button type="button" id="detail-tab-ingredients" role="tab" aria-controls="detail-ingredients">Ingredients & nutrition</button></div>
+          <section class="pack-detail" id="detail-inside"><h2>What’s inside</h2><p>A tangy mix with sugar-dusted shapes such as sour rings and gummy worms. Pick this pack for the sour candy fans in your group.</p><p>The clear window lets you see the candy through the pouch. The assortment pictured is illustrative and may vary.</p></section><section class="pack-detail" id="detail-delivery"><h2>Delivery</h2><p>Request a one-time drop for a party, gathering or office anywhere in Pakistan. For regular office refills, choose the subscription option and add your preferred schedule on the order form.</p><p>We’ll confirm availability, pricing in PKR and delivery arrangements before you pay.</p></section><section class="pack-detail" id="detail-ingredients"><h2>Ingredients & nutrition</h2><p>Ask for the current pack label when you request your quote. It’s the best place to check ingredients, allergens and nutrition for the mix you’ll receive.</p></section>
+        </div>
+      </div>
+    </section>
+    <section class="faq">
+  <h2>Good to know</h2>
+  <details><summary>How much will my order cost?</summary><p>Tell us which packs you want, the quantities, and your delivery city and area. We’ll confirm the price in PKR and any delivery charges before you commit.</p></details>
+  <details><summary>How does an office subscription work?</summary><p>Choose “Office subscription” in the form and tell us how often you’d like a refill. We’ll agree on a schedule before your first delivery.</p></details>
+  <details><summary>Can I order once for a party or team event?</summary><p>Yes. Choose one-time delivery and include your preferred date and headcount in the notes.</p></details>
+  <details><summary>Where can I check ingredients and allergens?</summary><p>Ask us for the ingredient and allergen information for the current mix before ordering. The selection can change.</p></details>
+</section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a href="../" aria-label="Happy Candy home"><img class="logo-image" width="1012" height="739" src="../assets/logo.png" alt="Happy Candy"></a>
+      <nav aria-label="Footer navigation"><a href="../shop/">Shop packs</a><a href="../story/">Our story</a><a href="../delivery/">Delivery</a><a href="../cart/">Cart</a></nav>
+      <p>Happy Candy · Pakistan</p>
+    </div>
+  </footer>
+</body>
+</html>

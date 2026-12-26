@@ -9,12 +9,15 @@
   };
   const maxQuantity = 999999999;
   const storageKey = 'happy-candy-cart-v1';
+  const siteRoot = new URL('./', document.currentScript.src);
+  const localPreview = location.protocol === 'file:';
   const storageError = 'The cart couldn’t be saved. Allow local storage in this browser and try again.';
   const find = selector => document.querySelector(selector);
   const params = new URLSearchParams(location.search);
   const isPlan = value => value === 'once' || value === 'subscription';
   const sameLine = (left, right) => left.mix === right.mix && left.box === right.box;
-  const productImage = mix => 'assets/' + mix + '.webp';
+  const productImage = mix => new URL('assets/' + mix + '.webp', siteRoot).href;
+  const productPage = mix => new URL(mix + '/' + (localPreview ? 'index.html' : ''), siteRoot).href;
   const boxText = item => item.box ? item.box + ' mini bags per box' : '';
   const itemName = item => products[item.mix] + (item.box ? ' (' + boxText(item) + ')' : '');
   const orderLine = item => item.quantity + ' × ' + itemName(item);
@@ -73,15 +76,6 @@
       badge.setAttribute('aria-hidden', 'true');
       badge.closest('a').setAttribute('aria-label', 'Cart, ' + total + (total === 1 ? ' item' : ' items'));
     }
-  }
-
-  if (find('#legacy-order')) {
-    const destination = new URL('cart.html', location.href);
-    for (const name of ['mix', 'qty', 'box', 'plan']) {
-      if (params.has(name)) destination.searchParams.set(name, params.get(name));
-    }
-    location.replace(destination.href);
-    return;
   }
 
   function wireAddForm(form) {
@@ -170,7 +164,7 @@
     const quantity = row.querySelector('input');
     const remove = row.querySelector('button');
     row.classList.add('theme-' + item.mix);
-    art.href = name.href = item.mix + '.html';
+    art.href = name.href = productPage(item.mix);
     art.querySelector('img').src = productImage(item.mix);
     name.textContent = products[item.mix];
     if (item.box) {

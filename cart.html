@@ -3,97 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your cart | Happy Candy</title>
-  <meta name="description" content="Shop gummies, sour candy and assorted sweets for delivery across Pakistan.">
-  <link rel="icon" href="assets/logo.png">
+  <title>Happy Candy</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="cart.css">
-  <script defer src="settings.js"></script>
-  <script defer src="site.js"></script>
-  <script defer src="cart.js"></script>
+  <script defer src="routes.js"></script>
 </head>
-<body class="page-cart">
-  <a href="#main" class="skip-link">Skip to content</a>
-  <div class="notice"><span class="star" aria-hidden="true">✦</span> Candy delivery across Pakistan <span class="star" aria-hidden="true">✦</span></div>
-  <header class="site-header">
-    <div class="header-inner">
-      <button type="button" id="menu" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
-      <nav id="nav" aria-label="Main navigation"><a href="shop.html">Shop packs</a><a href="story.html">Our story</a><a href="delivery.html">Delivery</a></nav>
-      <a href="index.html" class="logo" aria-label="Happy Candy home"><img class="logo-image" width="1012" height="739" src="assets/logo.png" alt="Happy Candy"></a>
-      <a class="cta header-order" href="cart.html" aria-current="page"><span>Cart</span> <span class="cart-count" data-cart-count>0</span></a>
+<body>
+  <main class="ordering">
+    <div class="sheet">
+      <p><a class="cta" href="cart/" data-page-redirect>Continue to Happy Candy</a></p>
     </div>
-  </header>
-  <main id="main" class="cart-page">
-    <div class="cart-wrap">
-      <div class="cart-heading">
-        <h1>Your cart</h1>
-        <a href="shop.html">‹ Keep shopping</a>
-      </div>
-      <noscript><p>Enable JavaScript to add candy to your cart and request a quote.</p></noscript>
-      <p class="cart-feedback" id="cart-feedback" role="status"></p>
-      <section class="cart-empty" id="cart-empty" hidden>
-        <h2>Your cart is empty</h2>
-        <p>Pick a mix, a bundle or a party box to get started.</p>
-        <a class="cta" href="shop.html">Shop candy packs <span aria-hidden="true">↗</span></a>
-      </section>
-      <div class="cart-layout" id="cart-layout" hidden>
-        <ul class="cart-items" id="cart-items" aria-label="Items in your cart"></ul>
-        <aside class="cart-summary" aria-labelledby="cart-summary-title">
-          <h2 id="cart-summary-title">Order summary</h2>
-          <p class="cart-total"><span>Items</span><strong id="cart-total">0</strong></p>
-          <p>We’ll confirm pricing and shipping to your city before you pay.</p>
-          <button class="cta" type="button" id="cart-order" aria-haspopup="dialog">Order now <span aria-hidden="true">↗</span></button>
-        </aside>
-      </div>
-      <template id="cart-line-template">
-        <li class="cart-line">
-          <a class="cart-line-art" tabindex="-1" aria-hidden="true"><img alt="" width="90" height="100"></a>
-          <div class="cart-line-info">
-            <h3><a class="cart-line-name"></a></h3>
-            <p class="cart-line-detail" hidden></p>
-          </div>
-          <div class="cart-line-controls">
-            <label>Quantity<input type="number" min="1" max="999999999" step="1" required></label>
-            <button type="button" class="cart-remove">Remove</button>
-          </div>
-        </li>
-      </template>
-    </div>
-
-    <dialog id="order-dialog" class="order-dialog" aria-labelledby="order-dialog-title">
-      <div class="dialog-heading">
-        <h2 id="order-dialog-title">Request your order</h2>
-        <button type="button" class="dialog-close" aria-label="Close order form">×</button>
-      </div>
-      <ul class="checkout-items" id="checkout-items" aria-label="Items in this request"></ul>
-      <form id="cart-order-form">
-        <label>Delivery plan<select name="plan"><option value="once">One-time delivery</option><option value="subscription">Office subscription</option></select></label>
-        <label id="cart-frequency" hidden>Preferred frequency<select name="frequency" disabled><option>Weekly</option><option>Every two weeks</option><option>Monthly</option><option>Let’s discuss</option></select></label>
-        <label>Your name<input name="customer" autocomplete="name" required maxlength="80"></label>
-        <label>Company (optional)<input name="company" autocomplete="organization" maxlength="100"></label>
-        <label>Phone or email<input name="contact" required maxlength="120"></label>
-        <label>City or town<input name="city" autocomplete="address-level2" required maxlength="100"></label>
-        <label>Delivery area<input name="area" autocomplete="address-level3" placeholder="Neighbourhood or locality" required maxlength="120"></label>
-        <label class="full">Notes (optional)<textarea rows="3" name="notes" maxlength="400" placeholder="Preferred date or special requests"></textarea></label>
-        <button class="cta" type="submit">Review request <span aria-hidden="true">↗</span></button>
-      </form>
-      <div id="review" hidden>
-        <pre id="cart-message" tabindex="0"></pre>
-        <p id="checkout-status" role="status"></p>
-        <div class="checkout-actions">
-          <a class="cta" id="send" hidden></a>
-          <button type="button" class="cta small" id="copy">Copy request</button>
-          <button type="button" class="checkout-edit" id="edit">Edit details</button>
-        </div>
-      </div>
-    </dialog>
   </main>
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <a href="index.html" aria-label="Happy Candy home"><img class="logo-image" width="1012" height="739" src="assets/logo.png" alt="Happy Candy"></a>
-      <nav aria-label="Footer navigation"><a href="shop.html">Shop packs</a><a href="story.html">Our story</a><a href="delivery.html">Delivery</a><a href="cart.html">Cart</a></nav>
-      <p>Happy Candy · Pakistan</p>
-    </div>
-  </footer>
 </body>
 </html>
